@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Roadmap UTBK &amp; Multi-PTN 2027</title>
+  <meta name="description" content="Aplikasi web responsif untuk mempersiapkan UTBK-SNBT 2027 dan perbandingan Multi-PTN dari pra-tes hingga masuk kuliah.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Desktop -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi Utama">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Roadmap UTBK</div>
+          <div class="brand-sub">Multi-PTN 2027</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-countdown" id="sidebar-countdown">
+          <div class="sc-label">Menuju UTBK 20 Apr 2027</div>
+          <div class="sc-value" id="sidebar-cd-days">-- hari</div>
+        </div>
+        <div class="sidebar-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-theme-toggle-desktop" title="Ubah Tema">
+            <span id="theme-icon-desktop"></span>
+            <span id="theme-label-desktop">Mode Terang</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-data-manager" title="Backup &amp; Reset Data">
+            <span id="data-icon-desktop"></span>
+            <span>Data</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Area Konten Utama -->
+    <div class="main-wrap">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand">
+            <div class="brand-logo sm" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div>
+              <div class="topbar-title" id="topbar-title">Dashboard</div>
+              <div class="topbar-sub" id="topbar-sub">Roadmap UTBK &amp; Multi-PTN 2027</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <!-- Mini indicator timer saat aktif di latar belakang -->
+          <button type="button" class="timer-pill hidden" id="topbar-timer-pill" title="Buka Timer Fokus">
+            <span class="pulse-dot"></span>
+            <span id="topbar-timer-text">25:00</span>
+          </button>
+
+          <button type="button" class="btn-icon mobile-only" id="btn-data-manager-mobile" aria-label="Backup dan Data"></button>
+          <button type="button" class="btn-icon" id="btn-theme-toggle-mobile" aria-label="Ubah Tema Gelap/Terang"></button>
+        </div>
+      </header>
+
+      <!-- Main View Container -->
+      <main class="main-content" id="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <!-- Bottom Tab Navigation (Mobile) -->
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi Bawah"></nav>
+
+  <!-- Drawer "Lainnya" (Mobile) -->
+  <div class="drawer-backdrop hidden" id="mobile-drawer-backdrop">
+    <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu Lainnya">
+      <div class="drawer-handle"></div>
+      <div class="drawer-header">
+        <span>Semua Modul</span>
+        <button type="button" class="btn-icon" id="btn-close-drawer" aria-label="Tutup Menu"></button>
+      </div>
+      <div class="drawer-grid" id="mobile-drawer-grid"></div>
+    </div>
+  </div>
+
+  <!-- Chart Tooltip Global -->
+  <div class="chart-tooltip hidden" id="chart-tooltip" role="tooltip"></div>
+
+  <!-- Modal & Toast Roots -->
+  <div id="modal-root"></div>
+  <div class="toast-root" id="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Classic Scripts (kompatibel baik via file:// maupun http://) -->
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/views-core.js"></script>
+  <script src="js/views-score.js"></script>
+  <script src="js/views-study.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
